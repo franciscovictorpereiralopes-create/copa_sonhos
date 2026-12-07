@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição | Copa sonhos</title>
+    <link rel="stylesheet" href="estilo.css">
+  </head>
+
+  <body>
+    <!-- Cabeçalho da página -->
+    <header>
+      <p>Copa sonhos</p>
+
+      <nav>
+        <a href="index.html">Voltar para o início</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Apresentação do formulário -->
+      <section>
+        <p>Faça parte da rodada</p>
+
+        <h1>Inscreva seu time</h1>
+
+        <p>
+          Preencha os dados abaixo. A organização entrará em contato
+          para confirmar a participação da equipe.
+        </p>
+      </section>
+
+      <!-- Formulário de inscrição -->
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Dados do responsável</legend>
+
+          <p>
+            <label for="nome">Nome completo</label><br>
+            <input
+              type="text"
+              id="nome"
+              name="nome"
+              required
+            >
+          </p>
+
+          <p>
+            <label for="idade">Idade</label><br>
+            <input
+              type="number"
+              id="idade"
+              name="idade"
+              min="10"
+              max="100"
+              required
+            >
+          </p>
+
+          <p>
+            <label for="email">E-mail</label><br>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+            >
+          </p>
+
+          <p>
+            <label for="telefone">Telefone</label><br>
+            <input
+              type="tel"
+              id="telefone"
+              name="telefone"
+              required
+            >
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Dados do time</legend>
+
+          <p>
+            <label for="nome-time">Nome do time</label><br>
+            <input
+              type="text"
+              id="nome-time"
+              name="nome-time"
+              required
+            >
+          </p>
+
+          <p>
+            <label for="jogadores">Quantidade de jogadores</label><br>
+            <input
+              type="number"
+              id="jogadores"
+              name="jogadores"
+              min="5"
+              max="12"
+              required
+            >
+          </p>
+
+          <p>
+            <label for="mensagem">
+              Mensagem para a organização
+            </label><br>
+
+            <textarea
+              id="mensagem"
+              name="mensagem"
+              rows="6"
+              cols="40"
+            ></textarea>
+          </p>
+        </fieldset>
+
+        <!-- Botão do formulário -->
+        <p>
+          <button type="submit">Enviar inscrição</button>
+        </p>
+      </form>
+
+      <!-- Link para voltar à página inicial -->
+      <p>
+        <a href="index.html">Voltar para a página inicial</a>
+      </p>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+      <p>Copa sonhos — jogar junto é o nosso campeonato.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

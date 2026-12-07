@@ -1,0 +1,224 @@
+/* CONFIGURAÇÃO GERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+/* CABEÇALHO */
+
+header {
+    background-color: #111;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 4px solid #f5c400;
+}
+
+
+header h1 {
+    font-size: 50px;
+    margin: 0;
+    font-weight: 900;
+    color: white;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-family: 'bungee' , sans-serif;
+    text-shadow: 4px 4px 0 #f5c400,7px 7px 0 #111;
+}
+
+
+/* MENU */
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f5c400;
+}
+
+
+/* BOTÃO */
+
+button {
+    background-color: #f5c400;
+    color: #111;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0,3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    background-color: #ffd633;
+    transform: scale(1.05);
+}
+
+
+/* CONTEÚDO */
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.10);
+    transition: 0.3;
+}
+section:hover {
+    transform: translateY(-3px);
+}
+
+
+/* TÍTULOS */
+
+h2 {
+    color: #111;
+    border-left: 5px solid #f5c400;
+    padding-left: 10px;
+}
+
+
+/* IMAGEM */
+
+section img {
+    display: block;
+    width: 100;
+    max-width: 700px;
+    height: auto;
+    object-fit: cover;
+    margin: 25px auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* TEXTO DA SEÇÃO */
+section p{
+    margin-top: 25px;
+}
+
+
+/* TABELA */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #111;
+    color: white;
+}
+
+
+/* LINKS */
+
+main a {
+    color: #111;
+    font-weight: bold;
+}
+
+main a:hover {
+    color: #d49f00;
+}
+
+
+/* FORMULÁRIO */
+
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+fieldset {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #f5c400;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}
